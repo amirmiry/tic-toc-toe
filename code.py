@@ -95,6 +95,22 @@ def computer_move():
 
 
 
+print("player: X\nComputer: O\n")
+while has_empty_scape():
+    print_board()
+    move = int(input("Enetr Your Move(1-9):"))
+    moved ,won = make_move(board,player,move)
+    if not moved :
+        print("invallid move\nTry again\n")
+        continue
+    if won:
+        print(colored("You Win!", "green"))
+        break
+    
+    elif computer_move()[1]:
+        print(colored("You Lose!", "red"))
+        break
+    
 
 
 
