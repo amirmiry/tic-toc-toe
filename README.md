@@ -26,8 +26,7 @@ git clone https://github.com/your-username/tic-tac-toe.git
 
 ---
 ## Navigate to the project folder:
-cd tic-tac-toe
----
+<h4>cd tic-tac-toe</h4>
 
 ## 🎯 How to Play
 
@@ -44,15 +43,18 @@ cd tic-tac-toe
 ---
 ## 🖼️ Example Output
 
-player: X
-Computer: O
-
-[1] [2] [3]
+### player: X
+### Computer: O
+<br>
+[1] [2] [3] 
+<br>
 [4] [5] [6]
+<br>
 [7] [8] [9]
-
+<br>
 Enter Your Move (1-9): 5
----
+<br>
+
 ## 👨‍💻 Author
 
 Created by amir miri
