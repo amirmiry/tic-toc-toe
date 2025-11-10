@@ -41,6 +41,14 @@ def make_move(brd,ply,mv ,undo=False):
 
 
 
+def can_move(brd,mv):
+    if mv in range(1,10) and isinstance(brd[mv-1] ,int):
+        return True
+    return False
+
+
+
+
 
 
 
