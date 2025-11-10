@@ -63,6 +63,37 @@ def can_move(brd,mv):
 
 
 
+def computer_move():
+    # computer can win??
+    sleep(1)
+    mv=-1
+    for i in range(1,10):
+        if make_move(board , computer ,i,True)[1]:
+            mv =i
+            break
+#in ths section we try to send one number each time and chek if we can move --> and can be winner by checking past action
+# [1] use it cuse of the make_move return two value and seccond one is  neccesery!
+
+# computer can make him lose ?
+    if mv == -1:
+        for j in range(1,10):
+            if make_move(board , player ,j,True)[1]:
+                mv  =j
+                break
+  
+    # making tuple again
+        if mv==-1:
+            for tup in LastTry:
+                for j in tup:
+                    if can_move(board,j):
+                        mv  =j
+                        break
+    return make_move(board,computer,mv)
+    # here real act will aplly !
+
+
+
+
 
 
 
