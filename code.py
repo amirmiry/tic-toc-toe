@@ -7,9 +7,6 @@ LastTry =((1,3,7,9),(5,),(2,4,6,8))
 def has_empty_scape():
     return board.count("X")+board.count("O")!=9
 
-
-
-
 def print_board():
     i = 1 
     for j in board:
@@ -21,9 +18,7 @@ def print_board():
             print(f"[{j}]",end=" ")
         if  i%3==0:
             print("\n","\n")
-        
         i+=1
-
 
 def make_move(brd,ply,mv ,undo=False):
     if can_move(brd ,mv):
@@ -49,18 +44,10 @@ def is_winner(brd,ply):
     return win
 
 
-
-
-
-
 def can_move(brd,mv):
     if mv in range(1,10) and isinstance(brd[mv-1] ,int):
         return True
     return False
-
-
-
-
 
 
 def computer_move():
@@ -80,7 +67,6 @@ def computer_move():
             if make_move(board , player ,j,True)[1]:
                 mv  =j
                 break
-  
     # making tuple again
         if mv==-1:
             for tup in LastTry:
@@ -90,9 +76,6 @@ def computer_move():
                         break
     return make_move(board,computer,mv)
     # here real act will aplly !
-
-
-
 
 
 print("player: X\nComputer: O\n")
