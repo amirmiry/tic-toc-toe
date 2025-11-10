@@ -1,12 +1,11 @@
-
-
-
-
-
-
-
-
-
+from termcolor import colored
+from time import sleep
+player ,computer = "X","O"
+board  = list(range(1,10))
+WaysTOwin = ((0,1,2),(3,4,5),(6,7,8,),(0,3,6),(1,4,7),(2,5,8),(0,4,8),(2,4,6))
+LastTry =((1,3,7,9),(5,),(2,4,6,8))
+def has_empty_scape():
+    return board.count("X")+board.count("O")!=9
 
 
 
