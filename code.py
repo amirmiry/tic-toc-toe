@@ -35,6 +35,18 @@ def make_move(brd,ply,mv ,undo=False):
     return False,False
 
 
+def is_winner(brd,ply):
+    win = True
+    #default it will be change after conditions
+    for tup in WaysTOwin:
+        win = True
+        for i in tup:
+            if brd[i] != ply:
+                win = False
+                break
+        if win:
+            break
+    return win
 
 
 
