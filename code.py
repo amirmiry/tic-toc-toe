@@ -26,6 +26,14 @@ def print_board():
         i+=1
 
 
+def make_move(brd,ply,mv ,undo=False):
+    if can_move(brd ,mv):
+        brd[mv-1] = ply
+        win =is_winner(brd,ply)
+        if undo:
+            brd[mv-1]=mv
+        return True ,win
+    return False,False
 
 
 
@@ -42,4 +50,14 @@ def print_board():
 
 
 
-        
+
+
+
+
+
+
+
+
+
+
+
